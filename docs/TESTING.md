@@ -13,6 +13,15 @@ The phase protocol requires exercising success and failure paths, cleaning demo 
 
 ## Audit result — 2026-12-07
 
-The repository was inspected and its documented test commands were identified, but PHP was not installed in the audit environment. Therefore no PHP syntax, database, HTTP or browser test is marked as rerun here.
+The local XAMPP PHP 8.0.30 CLI and a temporary MariaDB 10.4.32 development database were used. No production credentials, SMTP account or payment gateway was involved.
 
-The new workflow `.github/workflows/php-lint.yml` runs `php -l` on non-vendor PHP files in GitHub Actions. It is a syntax gate, not a replacement for database and browser acceptance tests.
+```text
+PHP lint: 582 files, 0 failures
+Migrations: 7 applied, 0 pending
+teste_fase2.php: 113/113
+teste_fase3.php: 151/151
+teste_fase8.php: 208/208
+teste_fase9.php: 162/162
+```
+
+The phase suites were run against a loopback-only PHP server with the documented local URL. The warnings about session configuration are non-fatal CLI/server warnings. The workflow `.github/workflows/php-lint.yml` remains a syntax gate, not a replacement for database and browser acceptance tests.

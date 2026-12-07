@@ -9,8 +9,9 @@
 - README reorganizado em inglês e português, com distinção entre protótipo documentado e publicação de produção.
 - Adicionado `.github/workflows/php-lint.yml` para lint de PHP e bloqueio de `config/config.php` em CI.
 - Adicionados registros de arquitetura, testes, desenvolvimento assistido por IA e casos técnicos.
-- PHP não está instalado no ambiente da auditoria; os números históricos acima não foram rerun e continuam identificados pela data de origem.
-- O próximo passo verificável é executar o lint, migrations, suítes e fluxos HTTP com PHP 8.x + MariaDB em ambiente de desenvolvimento fictício.
+- PHP 8.0.30, MariaDB 10.4.32 e o fluxo HTTP de loopback foram executados em ambiente fictício: lint 582/582, migrations 7 aplicadas/0 pendentes, Fase 2 113/113, Fase 3 151/151, Fase 8 208/208 e Fase 9 162/162.
+- Os números históricos acima continuam identificados pela data de origem; os números desta auditoria são apenas os comandos explicitamente registrados em `docs/TESTING.md`.
+- O pagamento permaneceu em sandbox e nenhum SMTP, credencial real ou deploy foi usado.
 
 ### Revisão de segurança — 06/08/2026
 Auditoria do sistema completo antes da publicação. Seis correções, cobertas por `tests/teste_seguranca.php` (46 testes). Detalhes de cada uma em [ERROS.md](ERROS.md).
