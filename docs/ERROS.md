@@ -19,6 +19,13 @@ Este arquivo contém o registro histórico de erros encontrados e corrigidos dur
 
 ## Histórico de Ocorrências
 
+## 2026-12-07 — Ambiente da auditoria sem PHP
+
+- Sintoma: `php` não foi encontrado no PATH desta máquina.
+- Causa: runtime PHP/XAMPP não disponível no ambiente de execução da auditoria.
+- Solução aplicada: não declarar testes PHP como aprovados; adicionar workflow de lint em GitHub Actions e registrar os comandos pendentes em `docs/TESTING.md`.
+- Como evitar no futuro: executar `php database/migrate.php --status` e `php tests/TestRunner.php` com PHP 8.x e MariaDB de demonstração antes de publicar novas badges ou resultados.
+
 ## 2026-08-06 - Cookie de sessão sem a flag Secure
 
 - Sintoma: Nenhum. Falha silenciosa, encontrada na revisão de segurança anterior à publicação.
