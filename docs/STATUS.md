@@ -3,6 +3,15 @@
 **Última atualização**: 06/08/2026  
 **Estado Atual**: **PROJETO CONCLUÍDO — as 9 fases do `docs/PLANO.md` foram entregues.** A Fase 9 fechou os componentes transversais: tratamento global de erros, tela de auditoria com restauração de registros, PHPMailer com SMTP, Cron de lembretes automáticos e polimento de acessibilidade. Baterias de teste: 181 (front-end) + 111 + 149 + 128 + 153 + 132 + 154 + 208 + 160 + 84 (integrações) + 46 (segurança) = **1.510 testes passando**, incluindo a verificação dos 12 Critérios de Aceitação do FSD.
 
+### Auditoria de portfólio — 07/12/2026
+
+- Branch local criada: `portfolio/professional-audit`.
+- README reorganizado em inglês e português, com distinção entre protótipo documentado e publicação de produção.
+- Adicionado `.github/workflows/php-lint.yml` para lint de PHP e bloqueio de `config/config.php` em CI.
+- Adicionados registros de arquitetura, testes, desenvolvimento assistido por IA e casos técnicos.
+- PHP não está instalado no ambiente da auditoria; os números históricos acima não foram rerun e continuam identificados pela data de origem.
+- O próximo passo verificável é executar o lint, migrations, suítes e fluxos HTTP com PHP 8.x + MariaDB em ambiente de desenvolvimento fictício.
+
 ### Revisão de segurança — 06/08/2026
 Auditoria do sistema completo antes da publicação. Seis correções, cobertas por `tests/teste_seguranca.php` (46 testes). Detalhes de cada uma em [ERROS.md](ERROS.md).
 
